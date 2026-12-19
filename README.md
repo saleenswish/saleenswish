@@ -1,4 +1,5 @@
-![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&color=6DACE4&duration=3000&pause=1000&repeat=false&center=false&width=300&height=30&lines=Still+Alive.)
+![Typing SVG](https://typingsvg.vercel.app/api/svg?width=900&height=50&repeat=false&backgroundColor=%2300000000&center=false&border=false&deletionBehavior=stay&lines=%5B%7B%22text%22%3A%22Still+Alive%22%2C%22font%22%3A%22JetBrains+Mono%22%2C%22color%22%3A%22%236dace4%22%2C%22fontSize%22%3A14%2C%22typingSpeed%22%3A0.08%2C%22deleteSpeed%22%3A0.5%7D%5D)
+
 ![Profile Views](https://komarev.com/ghpvc/?username=saleenswish&color=000000&style=for-the-badge)
 
 
