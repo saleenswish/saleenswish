@@ -1,6 +1,6 @@
 ## Hi there 👋
 <div align="center">
-  ![](https://komarev.com/ghpvc/?username=saleenswish&color=000000&style=for-the-badge)
+  ![Profile Views](https://komarev.com/ghpvc/?username=saleenswish&color=000000
 </div>
 <!--
 **saleenswish/saleenswish** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
